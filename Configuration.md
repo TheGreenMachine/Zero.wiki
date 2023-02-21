@@ -14,3 +14,7 @@ Typing "i" will switch to insert mode and then type "#export ROBOT_NAME=<insert_
 Each robot configuration file also requires an associated control board which is also configured through YAML in the **"Zero/src/main/resources/yaml/controlboard"** directory. To add a controlboard configuration with a name of "test," simply add a new file titled test.controlboard.config.yml following the associated json schema structure located in **"Zero/src/main/resources/schemas"**. 
 Note: the name "test" is being used for example purposes and can be replaced with any name of choice.
 For further information, visit the page on Controls.
+
+---
+
+2023 - FRC Team 1816 The Green Machine
